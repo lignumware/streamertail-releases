@@ -1,8 +1,8 @@
 {
-  "version": "2.0.0",
+  "version": "2.0.1",
   "released": "2026-12-25",
-  "notes": "2.0.0 is a big one: HomeFlix is now called Streamertail, by Lignumware. Your accounts, libraries, watch history, settings and license all stay as they are.\n * New name, new logo and a new look on every screen: home, film pages, the player and Admin.\n * A new chime when you sign in, with a logo animation to match.\n * Three themes: Dark, Medium and Light, or match your device. Everyone can also pick their own colour in Account > Appearance.\n * Admin opens on a new Activity page: who is watching, how busy the server is and what needs you.\n * Roku: a new app with its own player. Preview pictures while you skip, and buttons for subtitles, sound and quality. Your picture opens a menu with your lists, profiles and settings. \"Who's watching?\" asks who is there when the app opens, and a child's account needs a PIN to open an adult's, on every device.\n * The Android, Samsung and Windows apps have the new name, icons and colours.\n * Watch from anywhere: Streamertail now looks for a free Tailscale port and never takes one another app is using. Setup suggests a port too.\n * Licenses: a one-time license now covers every version 2 update, with no end date. Existing licenses work as before.\n * Fixed: film titles sat under the menu on phones, and long filter lists made the page too wide.\n * Later updates come from Streamertail's own address. This changes by itself.",
-  "url": "https://raw.githubusercontent.com/lignumware/streamertail-releases/main/downloads/2.0.0/Streamertail-2.0.0.hfupdate",
-  "size": 1016858,
-  "sha256": "69837c69727b5659e2fefd128ca53fe58639858f7bcec83da5b073d362c10589"
+  "notes": "2.0.1 is a small update:\n * Add user now has the profile settings too: child's account, show in \"Switch profile\", and the PIN. You no longer have to save first and then edit.\n * The PIN box says whose PIN it is, and that a child's profile doesn't need one.\n * Fixed: \"Can watch Live TV\" was ignored when adding a user.",
+  "url": "https://raw.githubusercontent.com/lignumware/streamertail-releases/main/downloads/2.0.1/Streamertail-2.0.1.hfupdate",
+  "size": 1016498,
+  "sha256": "f757c6dd6567d5c4dab7f1c21640222d6a2e6fbe1e9fa568a38fec971b14148d"
 }
