@@ -2,16 +2,16 @@
 
 Downloads for **Streamertail** by Lignumware, a self-hosted media server for your own movies, TV shows, music and more. Streamertail was called HomeFlix up to version 1.14.
 
-## Latest: 2.0.1
+## Latest: 2.0.2
 
-- [Windows](https://github.com/lignumware/streamertail-releases/raw/main/downloads/2.0.1/Streamertail-2.0.1-Setup.exe)
-- [Linux Mint / Ubuntu / Debian](https://github.com/lignumware/streamertail-releases/raw/main/downloads/2.0.1/Streamertail-2.0.1-LinuxMint.tar.gz)
-- [Other Linux](https://github.com/lignumware/streamertail-releases/raw/main/downloads/2.0.1/Streamertail-2.0.1-Linux.tar.gz)
+- [Windows](https://github.com/lignumware/streamertail-releases/raw/main/downloads/2.0.2/Streamertail-2.0.2-Setup.exe)
+- [Linux Mint / Ubuntu / Debian](https://github.com/lignumware/streamertail-releases/raw/main/downloads/2.0.2/Streamertail-2.0.2-LinuxMint.tar.gz)
+- [Other Linux](https://github.com/lignumware/streamertail-releases/raw/main/downloads/2.0.2/Streamertail-2.0.2-Linux.tar.gz)
 - [Android app](https://github.com/lignumware/streamertail-releases/raw/main/downloads/2.0.0/Streamertail-2.0.0-Android.apk)
 - [Roku app](https://github.com/lignumware/streamertail-releases/raw/main/downloads/2.0.0/Streamertail-2.0.0-Roku.zip) ([how to install](https://github.com/lignumware/streamertail-releases/raw/main/downloads/2.0.0/Streamertail-2.0.0-Roku-INSTALL.txt))
 - [Samsung TV app](https://github.com/lignumware/streamertail-releases/raw/main/downloads/2.0.0/Streamertail-2.0.0-Samsung.zip) ([how to install](https://github.com/lignumware/streamertail-releases/raw/main/downloads/2.0.0/Streamertail-2.0.0-Samsung-INSTALL.txt))
 
-The Android, Roku and Samsung apps did not change in 2.0.1, so their latest version is still 2.0.0.
+The Android, Roku and Samsung apps did not change in 2.0.2, so their latest version is still 2.0.0.
 
 Each version has its own folder under [downloads](downloads).
 
