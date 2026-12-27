@@ -1,8 +1,8 @@
 {
-  "version": "2.0.1",
-  "released": "2026-12-25",
-  "notes": "2.0.1 is a small update:\n * Add user now has the profile settings too: child's account, show in \"Switch profile\", and the PIN. You no longer have to save first and then edit.\n * The PIN box says whose PIN it is, and that a child's profile doesn't need one.\n * Fixed: \"Can watch Live TV\" was ignored when adding a user.",
-  "url": "https://raw.githubusercontent.com/lignumware/streamertail-releases/main/downloads/2.0.1/Streamertail-2.0.1.hfupdate",
-  "size": 1016498,
-  "sha256": "f757c6dd6567d5c4dab7f1c21640222d6a2e6fbe1e9fa568a38fec971b14148d"
+  "version": "2.0.2",
+  "released": "2026-12-26",
+  "notes": "2.0.2 adds the user guides:\n * User guide: open it from the menu under your picture. It shows how to find something to watch, use the player, make lists, switch profiles, and watch on phones and TVs.\n * Owner's guide: at the bottom of the Admin menu, for administrators. It covers setting up, adding films and people, children's accounts, backups, updates and common problems.\n * Fixed: some tick boxes didn't line up with their labels (Private folder, Can download, Live TV favourites).\n * Fixed: on a phone, the top of the page for entering a TV's code was hidden behind the menu.\n * Fixed: Library health took some films for TV episodes.",
+  "url": "https://raw.githubusercontent.com/lignumware/streamertail-releases/main/downloads/2.0.2/Streamertail-2.0.2.hfupdate",
+  "size": 5785145,
+  "sha256": "6e859b7a570f9b6e8ee34a29856406bdb178f14071886b8283a9c8186541c3cf"
 }
